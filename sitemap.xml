@@ -2,10 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://konosbiomedical.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://konosbiomedical.com/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://konosbiomedical.com/ja/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://konosbiomedical.com/ebc/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://konosbiomedical.com/ebc/en/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

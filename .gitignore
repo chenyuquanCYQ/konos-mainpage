@@ -7,3 +7,5 @@ __pycache__/
 *.pyc
 *.bat
 修改建議/
+build_lang.py
+src/
